@@ -1,0 +1,18 @@
+yfin
+Copyright 2026 Andrey Grigoriev
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product is a Java port of yfinance (https://github.com/ranaroussi/yfinance),
+Copyright Ran Aroussi and contributors, licensed under the Apache License,
+Version 2.0. Reference version: yfinance 1.8.0, tag commit
+e2f6104164b70085556fe2f8e194cf3ca18550f5.
+
+Portions derived from yfinance:
+- ported logic: Yahoo Finance endpoint usage, request parameters, response parsing,
+  session/crumb handling and price repair algorithms
+- vendored Protocol Buffers definition (pricing.proto) used by the live streaming module
+- ported test data (price repair test cases and their CSV data)
+
+yfin is not affiliated with, endorsed by, or vetted by Yahoo, Inc. Yahoo Finance data is
+intended for personal use only; refer to Yahoo's terms of use.
